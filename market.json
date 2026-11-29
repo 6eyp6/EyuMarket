@@ -1,8 +1,41 @@
 [
+  # Kütüphaneler
   {
-    "name": "Kronometre PRO",
-    "filename": "time.eyu",
-    "desc": "Basit bir kronometre.",
-    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/refs/heads/main/time.eyu"
+    "id": "ssd1306",
+    "name": "SSD1306 OLED",
+    "type": "lib",
+    "category": "Sürücüler",
+    "version": "1.0",
+    "author": "Eyudio Team",
+    "desc": "0.96 inch 128x64 I2C OLED ekran sürücüsü",
+    "filename": "ssd1306.eyu",
+    "targetDir": "/libs/",
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/libs/ssd1306.eyu"
+  },
+  {
+    "id": "mpu6050",
+    "name": "MPU-6050 IMU",
+    "type": "lib",
+    "category": "Sürücüler",
+    "version": "1.0",
+    "author": "Eyudio Team",
+    "desc": "6-Eksen ivme ve jiroskop sensör kütüphanesi",
+    "filename": "mpu6050.eyu",
+    "targetDir": "/libs/",
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/libs/mpu6050.eyu"
+  },
+  # Uygulamalar
+  {
+    "id": "oled_hello",
+    "name": "OLED Hello World",
+    "type": "app",
+    "category": "Demolar",
+    "version": "1.0",
+    "author": "Eyudio Team",
+    "desc": "SSD1306 çift ekran telemetri ve yazı demosu",
+    "filename": "oled_hello.eyu",
+    "targetDir": "/",
+    "depends": ["ssd1306"],
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/apps/oled_hello.eyu"
   }
 ]
