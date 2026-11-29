@@ -1,53 +1,37 @@
 [
-  # Kütüphaneler
+  // ==========================================
+  // === DONANIM VE SENSÖR KÜTÜPHANELERİ ===
+  // ==========================================
   {
-    "id": "ssd1306",
-    "name": "SSD1306 OLED",
-    "type": "lib",
-    "category": "Sürücüler",
-    "version": "1.0",
-    "author": "Eyudio Team",
-    "desc": "0.96 inch 128x64 I2C OLED ekran sürücüsü",
+    "name": "OLED SSD1306",
     "filename": "ssd1306.eyu",
-    "targetDir": "/libs/",
-    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/libs/ssd1306.eyu"
+    "desc": "I2C 0.96 inc OLED Ekran Surucusu",
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/libs/ssd1306.eyu",
+    "type": "lib"
   },
   {
-    "id": "mpu6050",
-    "name": "MPU-6050 IMU",
-    "type": "lib",
-    "category": "Sürücüler",
-    "version": "1.0",
-    "author": "Eyudio Team",
-    "desc": "6-Eksen ivme ve jiroskop sensör kütüphanesi",
+    "name": "MPU-6050 İvmeölçer",
     "filename": "mpu6050.eyu",
-    "targetDir": "/libs/",
-    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/libs/mpu6050.eyu"
+    "desc": "6 Eksen Jiroskop ve Ivmeolcer",
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/libs/mpu6050.eyu",
+    "type": "lib"
   },
-  # Uygulamalar
+
+  /* ==========================================
+     === KULLANICI UYGULAMALARI VE OYUNLAR ===
+     ========================================== */
   {
-    "id": "oled_hello",
     "name": "OLED Hello World",
-    "type": "app",
-    "category": "Demolar",
-    "version": "1.0",
-    "author": "Eyudio Team",
-    "desc": "SSD1306 çift ekran telemetri ve yazı demosu",
     "filename": "oled_hello.eyu",
-    "targetDir": "/",
-    "depends": ["ssd1306"],
-    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/apps/oled_hello.eyu"
+    "desc": "SSD1306 OLED Test ve Cizim Uygulamasi",
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/apps/oled_hello.eyu",
+    "type": "app"
   },
   {
-    "id": "breaker",
-    "name": "Time",
-    "type": "app",
-    "category": "Uygulamalar",
-    "version": "1.0",
-    "author": "Eyudio Team",
-    "desc": "Gerçek zamanlı saat",
+    "name": "EyuTime",
     "filename": "breaker.eyu",
-    "targetDir": "/",
-    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/apps/breaker.eyu"
+    "desc": "Gercek zamanli saat",
+    "url": "https://raw.githubusercontent.com/6eyp6/EyuMarket/main/apps/breaker.eyu",
+    "type": "app"
   }
 ]
